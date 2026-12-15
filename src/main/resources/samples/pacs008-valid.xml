@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:pacs.008.001.08">
+    <FIToFICstmrCdtTrf>
+        <GrpHdr>
+            <MsgId>MSG-20261215-0001</MsgId>
+            <CreDtTm>2026-12-15T10:00:00+09:00</CreDtTm>
+            <NbOfTxs>1</NbOfTxs>
+            <SttlmInf><SttlmMtd>INDA</SttlmMtd></SttlmInf>
+        </GrpHdr>
+        <CdtTrfTxInf>
+            <PmtId>
+                <InstrId>INSTR-0001</InstrId>
+                <EndToEndId>E2E-0001</EndToEndId>
+                <UETR>8a562c67-ca16-48ba-b074-65581be6f011</UETR>
+            </PmtId>
+            <IntrBkSttlmAmt Ccy="USD">25000.00</IntrBkSttlmAmt>
+            <IntrBkSttlmDt>2026-12-15</IntrBkSttlmDt>
+            <ChrgBr>SHAR</ChrgBr>
+            <Dbtr><Nm>Sakura Trading Co Ltd</Nm></Dbtr>
+            <DbtrAgt><FinInstnId><BICFI>BANKJPJT</BICFI></FinInstnId></DbtrAgt>
+            <CdtrAgt><FinInstnId><BICFI>BANKUS33</BICFI></FinInstnId></CdtrAgt>
+            <Cdtr><Nm>Pacific Imports LLC</Nm></Cdtr>
+        </CdtTrfTxInf>
+    </FIToFICstmrCdtTrf>
+</Document>
